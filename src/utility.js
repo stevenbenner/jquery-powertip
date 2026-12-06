@@ -170,18 +170,20 @@ function getViewportCollisions(coords, elementWidth, elementHeight) {
 		viewportLeft = session.scrollLeft,
 		viewportBottom = viewportTop + session.windowHeight,
 		viewportRight = viewportLeft + session.windowWidth,
+		elementTop = typeof coords.top === 'number' ? coords.top : Math.abs(coords.bottom - session.windowHeight) - elementHeight,
+		elementLeft = typeof coords.left === 'number' ? coords.left : Math.abs(coords.right - session.windowWidth) - elementWidth,
 		collisions = Collision.none;
 
-	if (coords.top < viewportTop || Math.abs(coords.bottom - session.windowHeight) - elementHeight < viewportTop) {
+	if (elementTop < viewportTop) {
 		collisions |= Collision.top;
 	}
-	if (coords.top + elementHeight > viewportBottom || Math.abs(coords.bottom - session.windowHeight) > viewportBottom) {
-		collisions |= Collision.bottom;
-	}
-	if (coords.left < viewportLeft || coords.right + elementWidth > viewportRight) {
+	if (elementLeft < viewportLeft) {
 		collisions |= Collision.left;
 	}
-	if (coords.left + elementWidth > viewportRight || coords.right < viewportLeft) {
+	if (elementTop + elementHeight > viewportBottom) {
+		collisions |= Collision.bottom;
+	}
+	if (elementLeft + elementWidth > viewportRight) {
 		collisions |= Collision.right;
 	}
 
