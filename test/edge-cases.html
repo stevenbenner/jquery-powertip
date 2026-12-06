@@ -61,6 +61,7 @@
 		#huge-text div, #huge-text-smart div  { text-align: center; }
 		#huge-text input, #huge-text-smart input { margin: 10px; padding: 10px; }
 		#huge-text .east, #huge-text-smart .east { margin-left: 450px; }
+		#horizontal-scroll-smart input { margin: 0 300px 0 100%; }
 		svg { display: block; margin: 0 auto; }
 		#session { position: fixed; right: 10px; top: 10px; font-size: 10px; width: 160px; background-color: #fff; border: 1px solid #ccc; padding: 10px; overflow: hidden; }
 		#session pre { margin: 0; }
@@ -162,6 +163,11 @@
 			<input type="button" class="south-east" value="South East" />
 			<input type="button" class="south-east-alt" value="South East Alt" />
 		</div>
+	</section>
+	<section id="horizontal-scroll-smart">
+		<h2>Horizontal Scroll with Smart Placement</h2>
+		<p>There is a button to the right of this box with an east tooltip. Scroll to it and make sure that smart placement chooses the correct fallbacks.</p>
+		<input type="button" value="Button" title="This is the tooltip text." />
 	</section>
 	<section id="svg-elements">
 		<h2>SVG Elements</h2>

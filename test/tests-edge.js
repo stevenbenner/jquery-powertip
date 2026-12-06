@@ -121,6 +121,12 @@ $(function() {
 	$('#huge-text-smart .south-west-alt').powerTip({ placement: 'sw-alt', smartPlacement: true });
 	$('#huge-text-smart .south-east-alt').powerTip({ placement: 'se-alt', smartPlacement: true });
 
+	// Horizontal scroll with smart placement
+	$('#horizontal-scroll-smart input').powerTip({
+		placement: 'e',
+		smartPlacement: true
+	});
+
 	// SVG elements
 	$('#svg-elements #red-ellipse1').powerTip({ placement: 'n' });
 	$('#svg-elements #red-ellipse2').powerTip({ placement: 'e' });
