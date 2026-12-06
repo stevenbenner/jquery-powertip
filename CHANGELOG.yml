@@ -6,6 +6,9 @@ v1.4.0:
     - section: Features & Improvements
       changes:
         - Added support for jQuery version 4.
+    - section: Bug Fixes
+      changes:
+        - Fixed smart placement choosing incorrect fallback for tooltips with right collision on horizontally scrolled pages.
 v1.3.2:
   date: 2022-03-06
   diff: https://github.com/stevenbenner/jquery-powertip/compare/v1.3.1...v1.3.2
